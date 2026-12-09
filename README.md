@@ -2,8 +2,6 @@
 
 # 🏛️ A SOFTWARE MUSEUM 🏛️
 
-<img width="1672" height="941" alt="45d141fe-a140-4dab-ba67-339f3a8e78cf" src="https://github.com/user-attachments/assets/7a2bfaf2-2821-4b3c-baa6-ad4312a38d1e" />
-
 > 收录Github中的实用项目，涵盖系统工具、网络代理、开发效率、AI 等多个领域。
 > 持续更新中... 🚀
 
