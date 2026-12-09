@@ -31,7 +31,7 @@
 - **仓库标签:** `bittorrent` `p2p` `downloader`
 - **仓库地址:** [transmission/transmission](https://github.com/transmission/transmission)
 - **官网地址:** [transmissionbt.com](https://transmissionbt.com)
-> 💡 **项目描述:** Transmission 官方 BitTorrent 客户端，轻量、跨平台，适合挂机下载、做种和远程管理。
+> 💡 **项目描述:** BitTorrent 客户端，轻量、跨平台，适合挂机下载、做种和远程管理。
 
 ### 📥 misterdownloadmanager
 - **开发语言:** Rust
@@ -92,13 +92,6 @@
 
 <a id="network-proxy"></a>
 ## 🌐 网络代理与通信 (Network & Proxy)
-
-### 🌐 ublockdnsclient
-- **开发语言:** Go
-- **仓库标签:** `dns` `ad-blocker` `privacy`
-- **仓库地址:** [ugzv/ublockdnsclient](https://github.com/ugzv/ublockdnsclient)
-- **官网地址:** [ublockdns.com](https://ublockdns.com)
-> 💡 **项目描述:** uBlockDNS 的跨平台系统 DNS 客户端，可在设备范围内拦截广告和跟踪器，并实时更新过滤规则。
 
 ### 🌐 github-chinese
 - **开发语言:** TypeScript
@@ -204,7 +197,7 @@
 - **仓库地址:** [Niko1221/Strata](https://github.com/Niko1221/Strata)
 > 💡 **项目描述:** 让普通消费级硬件也能一键安装和运行大 AI 模型的推理引擎，支持 Intel、AMD、NVIDIA 和 Apple 硬件，覆盖 Windows/Linux/Mac。
 
-### 🛠️ desktop
+### 🛠️ Zen Browser
 - **开发语言:** C++
 - **仓库标签:** `zen-browser` `firefox` `browser`
 - **仓库地址:** [zen-browser/desktop](https://github.com/zen-browser/desktop)
@@ -241,12 +234,6 @@
 - **仓库标签:** `driver` `driver-store` `windows`
 - **仓库地址:** [lostindark/DriverStoreExplorer](https://github.com/lostindark/DriverStoreExplorer)
 > 💡 **项目描述:** Windows 驱动存储 DriverStore 管理工具，可查看、清理和删除旧驱动，释放磁盘空间。
-
-### 🛠️ uBOL-home
-- **开发语言:** JavaScript
-- **仓库标签:** `adblocker` `browser-extension` `privacy`
-- **仓库地址:** [uBlockOrigin/uBOL-home](https://github.com/uBlockOrigin/uBOL-home)
-> 💡 **项目描述:** uBlock Origin Lite 的主页仓库，是适配 MV3 的轻量广告拦截扩展版本。
 
 ### 🛠️ ContextMenuManager
 - **开发语言:** C#
@@ -289,18 +276,6 @@
 - **官网地址:** [windhawk.net](https://windhawk.net)
 > 💡 **项目描述:** Windows 和程序定制市场，可通过模块修改任务栏、开始菜单、文件资源管理器等，实现丰富的界面和功能定制。
 
-### 🛠️ RHI
-- **开发语言:** C#
-- **仓库标签:** `reshade` `hdr` `installer`
-- **仓库地址:** [RankFTW/RHI](https://github.com/RankFTW/RHI)
-> 💡 **项目描述:** ReShade HDR 安装器，用于辅助安装和配置 ReShade 的 HDR 相关功能。
-
-### 🛠️ PowerToys
-- **开发语言:** C
-- **仓库标签:** `productivity` `windows` `utilities`
-- **仓库地址:** [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
-> 💡 **项目描述:** 微软官方的 Windows 效率工具合集，包含高级粘贴、取色器、命令面板、FancyZones、键盘管理器、PowerRename 等实用工具。
-
 ### 🛠️ SmartSub
 - **开发语言:** TypeScript
 - **仓库标签:** `subtitle` `whisper` `translate`
@@ -334,12 +309,6 @@
 - **仓库地址:** [luolangaga/tubatools](https://github.com/luolangaga/tubatools)
 - **官网地址:** [tubawinui3.cn](https://tubawinui3.cn/)
 > 💡 **项目描述:** 图吧工具箱的 WinUI 3 全新重构版，社区驱动，契合 Windows 11 设计风格，内置多种实用工具并保持更新。
-
-### 🛠️ dlss-swapper
-- **开发语言:** C#
-- **仓库标签:** `dlss` `gaming` `tool`
-- **仓库地址:** [beeradmoore/dlss-swapper](https://github.com/beeradmoore/dlss-swapper)
-> 💡 **项目描述:** 用于替换和管理游戏 DLSS 文件的工具，方便切换不同版本的 DLSS 动态库；仓库暂无官方描述。
 
 ### 🛠️ escrcpy
 - **开发语言:** JavaScript
@@ -530,7 +499,7 @@
 ---
 
 <a id="dev-productivity"></a>
-## 👨‍💻 开发与效率工具 (Development & Productivity)
+## 👨‍💻 效率工具 (Development & Productivity)
 
 ### 👨‍💻 Filee
 - **开发语言:** C#
@@ -566,6 +535,12 @@
 - **仓库地址:** [CopyTranslator/CopyTranslator](https://github.com/CopyTranslator/CopyTranslator)
 - **官网地址:** [copytranslator.github.io](https://copytranslator.github.io)
 > 💡 **项目描述:** 基于“复制即翻译”的外语阅读和翻译助手，适合阅读外文资料时快速翻译剪贴板内容。
+
+### 🛠️ PowerToys
+- **开发语言:** C
+- **仓库标签:** `productivity` `windows` `utilities`
+- **仓库地址:** [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
+> 💡 **项目描述:** 微软官方的 Windows 效率工具合集，包含高级粘贴、取色器、命令面板、FancyZones、键盘管理器、PowerRename 等实用工具。
 
 ---
 
@@ -640,18 +615,30 @@
 - **官网地址:** [sunshine.lizardbyte.dev](https://sunshine.lizardbyte.dev)
 > 💡 **项目描述:** 面向 Moonlight 的自托管游戏串流主机，可把电脑游戏画面串流到其他设备。
 
-### 🕹️ Launcher
+### 🕹️ Repentogon Launcher
 - **开发语言:** C++
-- **仓库标签:** `launcher` `mod-manager` `terraria`
+- **仓库标签:** `launcher` `mod-manager` `Isaac`
 - **仓库地址:** [TeamREPENTOGON/Launcher](https://github.com/TeamREPENTOGON/Launcher)
-> 💡 **项目描述:** Repentogon 的启动器，用于启动和管理相关游戏模组环境。
+> 💡 **项目描述:** The Binding of Isaac: Rebirth 的启动器，用于启动和管理相关游戏模组环境。
 
 ### 🕹️ cheat-engine
 - **开发语言:** Pascal
 - **仓库标签:** `game-hacking` `memory-scanner` `debugger`
 - **仓库地址:** [cheat-engine/cheat-engine](https://github.com/cheat-engine/cheat-engine)
 - **官网地址:** [cheatengine.org](http://cheatengine.org)
-> 💡 **项目描述:** Cheat Engine，面向游戏修改和调试的开发环境，可用于内存扫描、调试和模组制作。
+> 💡 **项目描述:** 面向游戏修改和调试的开发环境，可用于内存扫描、调试和模组制作。
+
+> ### 🛠️ RHI
+- **开发语言:** C#
+- **仓库标签:** `reshade` `hdr` `installer`
+- **仓库地址:** [RankFTW/RHI](https://github.com/RankFTW/RHI)
+> 💡 **项目描述:** ReShade HDR 安装器，用于辅助安装和配置 ReShade 的 HDR 相关功能。
+
+### 🛠️ dlss-swapper
+- **开发语言:** C#
+- **仓库标签:** `dlss` `gaming` `tool`
+- **仓库地址:** [beeradmoore/dlss-swapper](https://github.com/beeradmoore/dlss-swapper)
+> 💡 **项目描述:** 用于替换和管理游戏 DLSS 文件的工具，方便切换不同版本的 DLSS 动态库；仓库暂无官方描述。
 
 ---
 
@@ -663,7 +650,7 @@
 - **仓库标签:** `video-downloader` `m3u8-downloader` `chrome-extension`
 - **仓库地址:** [xifangczy/cat-catch](https://github.com/xifangczy/cat-catch)
 - **官网地址:** [cat-catch.94cat.com](https://cat-catch.94cat.com)
-> 💡 **项目描述:** “猫抓”浏览器资源嗅探扩展，可抓取网页中的视频、音频、m3u8 等资源，方便下载和保存。
+> 💡 **项目描述:** 浏览器资源嗅探扩展，可抓取网页中的视频、音频、m3u8 等资源，方便下载和保存。
 
 ### 🌐 Traduzir-paginas-web
 - **开发语言:** JavaScript
@@ -708,7 +695,7 @@
 - **仓库标签:** `adguard` `ad-blocker` `windows`
 - **仓库地址:** [AdguardTeam/AdguardForWindows](https://github.com/AdguardTeam/AdguardForWindows)
 - **官网地址:** [adguard.com](https://adguard.com/)
-> 💡 **项目描述:** AdGuard for Windows 的公开问题跟踪仓库，用于反馈和跟踪 Windows 版 AdGuard 的 Bug。
+> 💡 **项目描述:** 过滤并拦截广告及网站跟踪请求，保护用户隐私。
 
 ### 🔐 keepassxc
 - **开发语言:** C++
@@ -717,11 +704,24 @@
 - **官网地址:** [keepassxc.org](https://keepassxc.org/)
 > 💡 **项目描述:** 跨平台开源密码管理器，是 KeePass Password Safe 的社区移植版，支持密码、密钥文件、YubiKey 等。
 
-### 🔐 uBlock
+### 🔐 uBlock Origin
 - **开发语言:** JavaScript
 - **仓库标签:** `adblocker` `browser-extension` `privacy`
 - **仓库地址:** [gorhill/uBlock](https://github.com/gorhill/uBlock)
-> 💡 **项目描述:** uBlock Origin 高效广告拦截器，适用于 Chromium 和 Firefox，轻量快速，可拦截广告、跟踪器和恶意内容。
+> 💡 **项目描述:** 高效广告拦截器，适用于 Chromium 和 Firefox，轻量快速，可拦截广告、跟踪器和恶意内容。
+
+### 🛠️ uBlock Origin Lite
+- **开发语言:** JavaScript
+- **仓库标签:** `adblocker` `browser-extension` `privacy`
+- **仓库地址:** [uBlockOrigin/uBOL-home](https://github.com/uBlockOrigin/uBOL-home)
+> 💡 **项目描述:** uBlock Origin的轻量版本，是适配 MV3 的轻量广告拦截扩展版本。
+
+### 🌐 ublockdnsclient
+- **开发语言:** Go
+- **仓库标签:** `dns` `ad-blocker` `privacy`
+- **仓库地址:** [ugzv/ublockdnsclient](https://github.com/ugzv/ublockdnsclient)
+- **官网地址:** [ublockdns.com](https://ublockdns.com)
+> 💡 **项目描述:** 跨平台系统 DNS 客户端，可在设备范围内拦截广告和跟踪器，并实时更新过滤规则。
 
 ### 🔐 GOODBYEADS
 - **开发语言:** Python
